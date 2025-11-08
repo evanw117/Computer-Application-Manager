@@ -1,0 +1,57 @@
+
+/* Root style */
+.root {
+    -fx-background-color: #f4f4f4;
+    -fx-padding: 10px;
+}
+
+/* Header text styling */
+.text {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-fill: #003366;
+}
+
+/* Button styling */
+.button {
+    -fx-background-color: #449de6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 5px 10px;
+}
+.button:hover {
+    -fx-background-color: #d6dce2;
+}
+
+/* Table styling */
+.table-view {
+    -fx-font-size: 10px;
+    -fx-table-cell-border-color: transparent;
+    -fx-padding: 5px;
+}
+.table-view .column-header {
+    -fx-background-color: #e6e6e6;
+    -fx-font-weight: bold;
+}
+
+/* TextArea styling */
+.text-area {
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 5px;
+    -fx-padding: 5px;
+}
+
+/* Input field styling */
+.text-field {
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 5px;
+    -fx-padding: 5px;
+}
+
+/*Labels */
+.label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
